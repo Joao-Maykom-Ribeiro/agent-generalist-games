@@ -1,0 +1,11 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+matplotlib>=3.9
+jupyter>=1.0
+ipykernel>=6.29
+# runner local da competicao GGA (gga.runner)
+fastapi>=0.165
+uvicorn>=0.55
+playwright==1.60.0
+pillow>=13.0

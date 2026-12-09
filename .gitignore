@@ -1,0 +1,64 @@
+# Dados: nada da pasta data/ vai para o repositório (kit da competição, execuções,
+# quadros, vídeos e tabelas). Veja no README como recriar a estrutura.
+data/
+
+# Frames salvos pelo runner (--frames) e saídas de execução, em qualquer pasta
+frames/
+runs/
+gga-runs/
+
+# Vídeos, imagens de execução e arquivos grandes em qualquer pasta
+*.webm
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.jpg
+*.jpeg
+*.parquet
+*.zip
+*.tar
+*.tar.gz
+*.whl
+*.deb
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Notebook de outro projeto (preços de combustíveis da ANP), não faz parte do GGA
+notebooks/01-exploracao-precos-combustiveis.ipynb
+
+# Configuração local de ferramentas
+.claude/
+.vscode/
+.idea/
+
+# Chaves, tokens e credenciais
+.env
+.env.*
+*.env
+kaggle.json
+.kaggle/
+access_token
+*token*
+*secret*
+*credential*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
